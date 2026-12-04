@@ -29,6 +29,7 @@ termux_step_configure() {
 	export PYO3_CROSS_PYTHON_VERSION=$TERMUX_PYTHON_VERSION
 	export PYO3_CROSS_LIB_DIR=$TERMUX_PREFIX/lib
 	export PYTHONPATH=$TERMUX_PREFIX/lib/python${TERMUX_PYTHON_VERSION}/site-packages
+	export ANDROID_API_LEVEL="$TERMUX_PKG_API_LEVEL"
 }
 
 termux_step_post_make_install() {
